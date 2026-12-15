@@ -291,7 +291,7 @@ if __name__ == "__main__":
     def iqr(s):
         return s.quantile(0.75) - s.quantile(0.25)
 
-    print(run_pipeline(0, 8)['Original'][-1])
+    #print(run_pipeline(0, 8)['Original'][-1])
 
     summary = results.groupby(['set', 'clf', 'split'])[metric_cols].agg(['mean', 'std', 'median', iqr])
     p = results[results.split == 'val'].pivot_table(index='run', columns=['set', 'clf'], values='F1')
