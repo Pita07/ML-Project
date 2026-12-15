@@ -295,7 +295,7 @@ if __name__ == "__main__":
 
     summary = results.groupby(['set', 'clf', 'split'])[metric_cols].agg(['mean', 'std', 'median', iqr])
     p = results[results.split == 'val'].pivot_table(index='run', columns=['set', 'clf'], values='F1')
-    print(wilcoxon(p[('LDA', 'Bayes')], p[('LDA', 'Linear SVM')]))
+    #print(wilcoxon(p[('LDA', 'Bayes')], p[('LDA', 'Linear SVM')]))
 
     test = results[results.split == 'test']
     g = test.groupby(['set', 'clf'])[metric_cols]

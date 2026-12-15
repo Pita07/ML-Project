@@ -4,7 +4,8 @@ from Experiments import run_pipeline
 from Main import bayes_fit, bayes_scores, class_labels, original_data, class_column
 
 order = ['Low', 'Moderate', 'High']
-X_tr, y_tr, X_val, y_val, X_te, y_te, test_index, _ = run_pipeline(0)['LDA']
+# X_tr, y_tr, X_val, y_val, X_te, y_te, test_index, _ = run_pipeline(0)['LDA']
+X_tr, y_tr, X_val, y_val, X_te, y_te, test_index, _ = run_pipeline(0, 8)['LDA']
 means, covs, priors = bayes_fit(X_tr, y_tr)
 y_pred = class_labels[np.argmax(bayes_scores(X_te, means, covs, priors), axis=1)]
 
