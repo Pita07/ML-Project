@@ -1,3 +1,6 @@
+# Purpose: Draw a message using turtle graphics, separately from the machine learning experiments.
+# Generative AI disclosure: ChatGPT/Codex assisted with this file's review and documentation.
+
 import turtle
 
 STROKES = {

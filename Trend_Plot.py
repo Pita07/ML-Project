@@ -1,3 +1,7 @@
+# Purpose: Compare validation macro F1 across selected-feature counts and save the trend table and plot.
+# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
+# evaluation scaffolding, result interpretation, and documentation.
+
 import numpy as np, pandas as pd, matplotlib.pyplot as plt
 from sklearn.metrics import f1_score
 from Experiments import run_pipeline

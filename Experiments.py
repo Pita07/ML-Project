@@ -1,3 +1,7 @@
+# Purpose: Run repeated stratified experiments and save validation and test metrics with summary statistics.
+# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
+# evaluation scaffolding, result interpretation, and documentation.
+
 from pathlib import Path
 
 import numpy as np

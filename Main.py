@@ -1,3 +1,7 @@
+# Purpose: Load and encode the dataset, analyse features, and compare classifiers with PCA and LDA.
+# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
+# evaluation scaffolding, result interpretation, and documentation.
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
