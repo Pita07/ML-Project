@@ -1,6 +1,5 @@
 # Purpose: Inspect the confusion matrix, class metrics, and error profiles for the selected LDA and Bayes model.
-# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
-# evaluation scaffolding, result interpretation, and documentation.
+# Generative-AI disclosure: Claude (Anthropic) assisted with reviewing this code 
 
 import numpy as np
 from sklearn.metrics import confusion_matrix, classification_report

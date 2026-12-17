@@ -1,6 +1,5 @@
 # Purpose: Run repeated stratified experiments and save validation and test metrics with summary statistics.
-# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
-# evaluation scaffolding, result interpretation, and documentation.
+# Generative-AI disclosure: Claude (Anthropic) wrote evaluate() and reviewed the fit_and_score/summary scaffolding and run_pipeline(); the authors integrated, ran and adapted the code.
 
 from pathlib import Path
 

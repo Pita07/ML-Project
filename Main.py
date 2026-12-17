@@ -1,6 +1,5 @@
-# Purpose: Load and encode the dataset, analyse features, and compare classifiers with PCA and LDA.
-# Generative AI disclosure: ChatGPT/Codex assisted with project code review,
-# evaluation scaffolding, result interpretation, and documentation.
+# Purpose: Load and encode the dataset, analyse features (single seed-42 split), define the course classifiers, and compare them with PCA and LDA.
+# Generative-AI disclosure: Claude (Anthropic) assisted with reviewing this code 
 
 import numpy as np
 import pandas as pd
@@ -83,6 +82,16 @@ if __name__ == "__main__":
     X_validation = X_validation.reindex(columns=X_train.columns, fill_value=0)
     X_test = X_test.reindex(columns=X_train.columns, fill_value=0)
 
+    # Analyze the features
+    feats = original_data.drop(columns=[original_data.columns[0], class_column])
+    num = feats.select_dtypes('number')
+    print(num.agg(['mean', 'std', 'median', lambda s: s.quantile(.25),
+                lambda s: s.quantile(.75), 'min', 'max']).T.round(2))
+    for c in feats.select_dtypes(exclude='number'):
+        vc = original_data[c].value_counts()
+        print(c, '| levels:', original_data[c].nunique(), '| top:', vc.index[0],
+            f'{vc.iloc[0] / len(original_data):.1%}', '| missing:', original_data[c].isna().sum())
+    print(original_data[class_column].value_counts())
 
 # =============================================================================
 # --- Feature Selection ---
